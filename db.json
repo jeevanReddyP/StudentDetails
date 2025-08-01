@@ -1,0 +1,16 @@
+{
+  "Students": [
+    {
+      "id": 1,
+      "name": "Ravi",
+      "course": "Full Stack Web",
+      "batch": "April 2025"
+    },
+    {
+      "id": 2,
+      "name": "Jeevan Reddy",
+      "course": "DataAnalist",
+      "batch": "Jan 2025"
+    }
+  ]
+}
